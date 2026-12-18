@@ -1,0 +1,25 @@
+var classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest =
+[
+    [ "assessmentWarningsProvider", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a1c0a1b597947ed5b50b0297a7880c7cc", null ],
+    [ "mergedFindingsProvider", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a359613fd14cfe6c193118a4eeaa8537b", null ],
+    [ "reportData", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#aa5611da70a74126ede1f7adf05dc2394", null ],
+    [ "sectionSettingsProvider", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#aec77a660c1dd8e23511a4a21dbe2c2bd", null ],
+    [ "setUp", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a2ba434935d7187b82823266a5489bd70", null ],
+    [ "testAbsoluteUploadLinkEscapesMarkdownCharacters", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a071119725ae40839883c2c10d7c7836d", null ],
+    [ "testAssessmentWarnings", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#ac09cce0ac839c277932642470a5105b1", null ],
+    [ "testCommentedFindingsAreGroupedLikeDoc", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a4be9e3aef12e1a2cdbb8f0227937866b", null ],
+    [ "testLicenseCountsAreEscapedDisplayValues", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a0d5287c9e45a326b4569647699299e21", null ],
+    [ "testLicensesAreGroupedByRisk", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#ac870bbd86093dd8289dd7862ecb4e4f2", null ],
+    [ "testMergedFindingsMatchDocReport", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#aa3708aff2a9e22ae5d01a54e36a518e9", null ],
+    [ "testNestedObligationJsonFallsBackToText", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a8e7e83e3a693fea679185c24260a0ac0", null ],
+    [ "testObligationJsonAcceptsScalarValues", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a7cef9c994b4f467087989057d72c34e8", null ],
+    [ "testObligationsAreListed", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a089cd5ce2d99c43ba5d4634772cb0ecd", null ],
+    [ "testRelativeUploadLinkIsPlainText", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a21fc845c6f3f666554ecf280a3495742", null ],
+    [ "testRenderFollowsUnifiedReportSectionOrder", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#af6699afbf7190845403563f50e00d868", null ],
+    [ "testRenderRespectsReportSectionSettings", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a751bcab830f2686499e1d28abafda746", null ],
+    [ "testSharedSectionHeadingSettings", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a0c80b0645f2b15b229993a4bf5d1beff", null ],
+    [ "testTableCellsEscapeMarkdownAndLineBreaks", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#ab94795689b61be4b6eb230de689e6cb0", null ],
+    [ "testUnsafeUploadLinkIsPlainText", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a6cc873763c6e68b7407ebe3c6637250b", null ],
+    [ "testUploadLinkWithNewlineIsPlainText", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a1560ed7e2d288cca3bf5f7623bd26337", null ],
+    [ "$writer", "dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html#a768bfc278b98931f04d7e0a820859ebd", null ]
+];

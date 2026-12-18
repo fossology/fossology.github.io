@@ -1,0 +1,234 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="161,4792,376,4819"/>
+<area shape="rect" id="node2" href="$dd/db6/classAdminFolderSizeTest.html" title=" " alt="" coords="483,461,640,488"/>
+<area shape="rect" id="node3" href="$de/de0/classAdminLicenseFileTest.html" title="Test for admin_license_file::isAgentPlaceholderText() @runTestsInSeparateProcesses @preserveGlobalSta..." alt="" coords="480,512,643,539"/>
+<area shape="rect" id="node4" href="$db/d23/classAgentAdderTest.html" title="Test for AgentAdder::agentsAdd(), covering the scheduling&#45;order fix @runTestsInSeparateProcesses @pre..." alt="" coords="499,563,623,589"/>
+<area shape="rect" id="node5" href="$d6/dbb/classAjaxShowJobsTest.html" title=" " alt="" coords="492,613,631,640"/>
+<area shape="rect" id="node6" href="$de/dab/classCommonCliTest.html" title="Tests for common CLI operations." alt="" coords="499,664,623,691"/>
+<area shape="rect" id="node17" href="$d3/dcc/classCompatibilitySchedulerTest.html" title="Functional test cases for compatibility agent using scheduler." alt="" coords="461,715,661,741"/>
+<area shape="rect" id="node18" href="$db/dc6/classDeciderAgentPluginTest.html" title="Test for class DeciderAgentPlugin, covering the malformed&#45;request guards on scheduleAgent(),..." alt="" coords="473,765,649,792"/>
+<area shape="rect" id="node19" href="$d2/d2f/classFossology_1_1CliXml_1_1Test_1_1SchedulerTest.html" title=" " alt="" coords="479,817,643,858"/>
+<area shape="rect" id="node20" href="$da/d90/classFossology_1_1Decider_1_1DeciderAgentKotobaTest.html" title="Unit tests for DeciderAgent::autodecideIfKotobaMatchesNoContradiction()" alt="" coords="464,882,659,923"/>
+<area shape="rect" id="node21" href="$d7/d70/classFossology_1_1Decider_1_1DeciderAgentTest.html" title=" " alt="" coords="464,947,659,989"/>
+<area shape="rect" id="node22" href="$dc/d3f/classFossology_1_1Decider_1_1Test_1_1SchedulerTest.html" title="Test cases for interaction between decider and scheduler." alt="" coords="476,1013,647,1054"/>
+<area shape="rect" id="node23" href="$d6/d41/classFossology_1_1DeciderJob_1_1Test_1_1SchedulerTest.html" title="Test interactions between scheduler and agent." alt="" coords="481,1078,642,1119"/>
+<area shape="rect" id="node24" href="$d3/d8d/classFossology_1_1Lib_1_1Application_1_1BulkTextExportTest.html" title="Test for class BulkTextExport." alt="" coords="468,1143,655,1185"/>
+<area shape="rect" id="node25" href="$d1/dc5/classFossology_1_1Lib_1_1Application_1_1CustomTextEscapingTest.html" title="Test for class CustomTextEscaping." alt="" coords="468,1209,655,1250"/>
+<area shape="rect" id="node26" href="$d7/d32/classFossology_1_1Lib_1_1Application_1_1CustomTextImportTest.html" title="Test for class CustomTextImport." alt="" coords="468,1274,655,1315"/>
+<area shape="rect" id="node27" href="$d5/dfb/classFossology_1_1Lib_1_1Application_1_1LicenseCompatibilityRulesYamlImportTest.html" title="Test for LicenseCompatibilityRulesYamlImport." alt="" coords="446,1340,677,1396"/>
+<area shape="rect" id="node28" href="$da/dd4/classFossology_1_1Lib_1_1Application_1_1LicenseCsvExportTest.html" title="Test for class LicenseCsvExport." alt="" coords="468,1421,655,1462"/>
+<area shape="rect" id="node29" href="$d6/dd5/classFossology_1_1Lib_1_1Application_1_1LicenseCsvImportTest.html" title="Test for LicenseCsvImport." alt="" coords="468,1486,655,1527"/>
+<area shape="rect" id="node30" href="$d4/d5c/classFossology_1_1Lib_1_1Application_1_1RepositoryApiTest.html" title="Test for RepositoryApi." alt="" coords="468,1551,655,1593"/>
+<area shape="rect" id="node31" href="$dd/d2c/classFossology_1_1Lib_1_1Application_1_1UserInfoTest.html" title="Unit tests for UserInfo class." alt="" coords="468,1617,655,1658"/>
+<area shape="rect" id="node32" href="$d1/de3/classFossology_1_1Lib_1_1Auth_1_1AuthTest.html" title="Test for class Auth." alt="" coords="489,1682,633,1723"/>
+<area shape="rect" id="node33" href="$d6/d02/classFossology_1_1Lib_1_1BusinessRules_1_1AgentLicenseEventProcessorTest.html" title=" " alt="" coords="442,1747,681,1789"/>
+<area shape="rect" id="node34" href="$df/de5/classFossology_1_1Lib_1_1BusinessRules_1_1ClearingDecisionFilterTest.html" title=" " alt="" coords="457,1813,665,1854"/>
+<area shape="rect" id="node35" href="$dc/dac/classFossology_1_1Lib_1_1BusinessRules_1_1ClearingDecisionProcessorTest.html" title=" " alt="" coords="449,1878,674,1919"/>
+<area shape="rect" id="node36" href="$da/d80/classFossology_1_1Lib_1_1BusinessRules_1_1ClearingEventProcessorTest.html" title=" " alt="" coords="457,1943,665,1985"/>
+<area shape="rect" id="node37" href="$d3/dce/classFossology_1_1Lib_1_1BusinessRules_1_1LicenseMapTest.html" title=" " alt="" coords="457,2009,665,2050"/>
+<area shape="rect" id="node38" href="$d7/d54/classFossology_1_1Lib_1_1Dao_1_1AgentDaoTest.html" title=" " alt="" coords="444,2075,679,2101"/>
+<area shape="rect" id="node39" href="$d5/dc2/classFossology_1_1Lib_1_1Dao_1_1ClearingDaoTest.html" title=" " alt="" coords="462,2126,661,2167"/>
+<area shape="rect" id="node40" href="$d0/da0/classFossology_1_1Lib_1_1Dao_1_1CopyrightDaoTest.html" title=" " alt="" coords="458,2191,665,2233"/>
+<area shape="rect" id="node41" href="$dd/d05/classFossology_1_1Lib_1_1Dao_1_1Data_1_1ItemTreeBoundsTest.html" title=" " alt="" coords="474,2257,649,2298"/>
+<area shape="rect" id="node42" href="$dd/d52/classFossology_1_1Lib_1_1Dao_1_1FolderDaoTest.html" title=" " alt="" coords="469,2322,653,2363"/>
+<area shape="rect" id="node43" href="$d4/d7e/classFossology_1_1Lib_1_1Dao_1_1LicenseDaoTest.html" title=" " alt="" coords="465,2387,658,2429"/>
+<area shape="rect" id="node44" href="$d1/d4b/classFossology_1_1Lib_1_1Dao_1_1PfileDaoTest.html" title="Test cases for PfileDao." alt="" coords="449,2453,673,2480"/>
+<area shape="rect" id="node45" href="$d5/d68/classFossology_1_1Lib_1_1Dao_1_1ShowJobsDaoTest.html" title=" " alt="" coords="458,2505,665,2546"/>
+<area shape="rect" id="node46" href="$d9/d11/classFossology_1_1Lib_1_1Dao_1_1TreeDaoTest.html" title=" " alt="" coords="450,2571,673,2597"/>
+<area shape="rect" id="node47" href="$db/d02/classFossology_1_1Lib_1_1Dao_1_1UploadDaoTest.html" title=" " alt="" coords="466,2622,657,2663"/>
+<area shape="rect" id="node48" href="$d5/d6d/classFossology_1_1Lib_1_1Dao_1_1UploadPermissionDaoTest.html" title=" " alt="" coords="466,2687,657,2729"/>
+<area shape="rect" id="node49" href="$d5/d2b/classFossology_1_1Lib_1_1Dao_1_1UserDaoTest.html" title=" " alt="" coords="448,2753,675,2780"/>
+<area shape="rect" id="node50" href="$de/d4b/classFossology_1_1Lib_1_1Data_1_1AgentRefTest.html" title=" " alt="" coords="489,2805,634,2846"/>
+<area shape="rect" id="node51" href="$d9/d3c/classFossology_1_1Lib_1_1Data_1_1Clearing_1_1AgentClearingEventTest.html" title=" " alt="" coords="442,2870,681,2911"/>
+<area shape="rect" id="node52" href="$de/db1/classFossology_1_1Lib_1_1Data_1_1Clearing_1_1ClearingEventTest.html" title=" " alt="" coords="461,2935,662,2977"/>
+<area shape="rect" id="node53" href="$dd/d9c/classFossology_1_1Lib_1_1Data_1_1Clearing_1_1ClearingResultTest.html" title=" " alt="" coords="459,3001,664,3042"/>
+<area shape="rect" id="node54" href="$d3/d3d/classFossology_1_1Lib_1_1Data_1_1ClearingDecisionBuilderTest.html" title=" " alt="" coords="457,3066,665,3107"/>
+<area shape="rect" id="node55" href="$de/d98/classFossology_1_1Lib_1_1Data_1_1CycloneDxSettingsTest.html" title=" " alt="" coords="474,3131,649,3173"/>
+<area shape="rect" id="node56" href="$dd/d17/classFossology_1_1Lib_1_1Data_1_1Folder_1_1FolderTest.html" title=" " alt="" coords="489,3197,634,3238"/>
+<area shape="rect" id="node57" href="$d1/dc2/classFossology_1_1Lib_1_1Data_1_1HighlightTest.html" title=" " alt="" coords="489,3262,634,3303"/>
+<area shape="rect" id="node58" href="$df/da9/classFossology_1_1Lib_1_1Data_1_1LicenseMatchTest.html" title=" " alt="" coords="489,3327,634,3369"/>
+<area shape="rect" id="node59" href="$d9/df1/classFossology_1_1Lib_1_1Data_1_1LicenseRefTest.html" title=" " alt="" coords="489,3393,634,3434"/>
+<area shape="rect" id="node60" href="$d7/da3/classFossology_1_1Lib_1_1Data_1_1LicenseTest.html" title=" " alt="" coords="489,3458,634,3499"/>
+<area shape="rect" id="node61" href="$d8/d4a/classFossology_1_1Lib_1_1Data_1_1Package_1_1PackageTest.html" title=" " alt="" coords="480,3523,643,3565"/>
+<area shape="rect" id="node62" href="$d2/d26/classFossology_1_1Lib_1_1Data_1_1TextFragmentTest.html" title=" " alt="" coords="489,3589,634,3630"/>
+<area shape="rect" id="node63" href="$d2/deb/classFossology_1_1Lib_1_1Data_1_1Tree_1_1ItemTest.html" title=" " alt="" coords="489,3654,634,3695"/>
+<area shape="rect" id="node64" href="$d8/df7/classFossology_1_1Lib_1_1Data_1_1Upload_1_1UploadTest.html" title=" " alt="" coords="487,3719,635,3761"/>
+<area shape="rect" id="node65" href="$d1/d0d/classFossology_1_1Lib_1_1Db_1_1DbManagerTest.html" title=" " alt="" coords="443,3785,680,3812"/>
+<area shape="rect" id="node66" href="$d8/d7d/classFossology_1_1Lib_1_1Db_1_1DbManagerTestCase.html" title=" " alt="" coords="456,3837,667,3878"/>
+<area shape="rect" id="node69" href="$db/d0a/classFossology_1_1Lib_1_1Html_1_1LinkElementTest.html" title=" " alt="" coords="488,3902,635,3943"/>
+<area shape="rect" id="node70" href="$de/d25/classFossology_1_1Lib_1_1Html_1_1SimpleElementTest.html" title=" " alt="" coords="486,3967,637,4009"/>
+<area shape="rect" id="node71" href="$dd/dbb/classFossology_1_1Lib_1_1Plugin_1_1DefaultPluginTest.html" title=" " alt="" coords="484,4033,639,4074"/>
+<area shape="rect" id="node72" href="$df/dc8/classFossology_1_1Lib_1_1Proxy_1_1DbViewProxyTest.html" title=" " alt="" coords="486,4098,637,4139"/>
+<area shape="rect" id="node73" href="$d3/d1f/classFossology_1_1Lib_1_1Proxy_1_1LatestScannerProxyTest.html" title=" " alt="" coords="471,4163,652,4205"/>
+<area shape="rect" id="node74" href="$df/d79/classFossology_1_1Lib_1_1Proxy_1_1LicenseViewProxyTest.html" title=" " alt="" coords="476,4229,647,4270"/>
+<area shape="rect" id="node75" href="$d7/db1/classFossology_1_1Lib_1_1Proxy_1_1ScanJobProxyTest.html" title=" " alt="" coords="486,4294,637,4335"/>
+<area shape="rect" id="node76" href="$d2/ddd/classFossology_1_1Lib_1_1Proxy_1_1UploadBrowseProxyTest.html" title=" " alt="" coords="470,4359,653,4401"/>
+<area shape="rect" id="node77" href="$dc/d7c/classFossology_1_1Lib_1_1Proxy_1_1UploadTreeProxyTest.html" title=" " alt="" coords="480,4425,643,4466"/>
+<area shape="rect" id="node78" href="$d7/d9c/classFossology_1_1Lib_1_1Proxy_1_1UploadTreeViewProxyTest.html" title=" " alt="" coords="464,4490,659,4531"/>
+<area shape="rect" id="node79" href="$d6/d52/classFossology_1_1Lib_1_1Report_1_1ClearedGetterCommonTest.html" title=" " alt="" coords="460,4555,663,4597"/>
+<area shape="rect" id="node80" href="$d0/d77/classFossology_1_1Lib_1_1Test_1_1EnumMapTestBase.html" title=" " alt="" coords="487,4621,636,4662"/>
+<area shape="rect" id="node84" href="$d9/d4e/classFossology_1_1Lib_1_1Test_1_1ReflectoryTest.html" title=" " alt="" coords="491,4686,631,4727"/>
+<area shape="rect" id="node85" href="$d2/da9/classFossology_1_1Lib_1_1Test_1_1TestLiteDbTest.html" title=" " alt="" coords="491,4751,631,4793"/>
+<area shape="rect" id="node86" href="$de/dc7/classFossology_1_1Lib_1_1Test_1_1TestPgDbTest.html" title=" " alt="" coords="491,4817,631,4858"/>
+<area shape="rect" id="node87" href="$d1/d74/classFossology_1_1Lib_1_1Text_1_1EncodingConverterTest.html" title=" " alt="" coords="474,4882,649,4923"/>
+<area shape="rect" id="node88" href="$d9/dcd/classFossology_1_1Lib_1_1UI_1_1FolderNavTest.html" title=" " alt="" coords="449,4948,673,4975"/>
+<area shape="rect" id="node89" href="$dc/d1b/classFossology_1_1Lib_1_1UI_1_1MenuHookTest.html" title="Test for class MenuHook." alt="" coords="447,4999,675,5025"/>
+<area shape="rect" id="node90" href="$d8/d98/classFossology_1_1Lib_1_1Util_1_1ArrayOperationTest.html" title=" " alt="" coords="486,5050,637,5091"/>
+<area shape="rect" id="node91" href="$d5/d2a/classFossology_1_1Lib_1_1Util_1_1StringOperationTest.html" title=" " alt="" coords="484,5115,639,5157"/>
+<area shape="rect" id="node92" href="$d2/df6/classFossology_1_1Lib_1_1Util_1_1TimingLoggerTest.html" title=" " alt="" coords="491,5181,632,5222"/>
+<area shape="rect" id="node93" href="$d5/d47/classFossology_1_1Lib_1_1View_1_1HighlightProcessorTest.html" title=" " alt="" coords="474,5246,649,5287"/>
+<area shape="rect" id="node94" href="$dc/d97/classFossology_1_1Lib_1_1View_1_1HighlightRendererTest.html" title=" " alt="" coords="476,5311,647,5353"/>
+<area shape="rect" id="node95" href="$d3/d8b/classFossology_1_1Lib_1_1View_1_1HighlightStateTest.html" title=" " alt="" coords="488,5377,635,5418"/>
+<area shape="rect" id="node96" href="$da/d90/classFossology_1_1Lib_1_1View_1_1PagedHexResultTest.html" title=" " alt="" coords="482,5442,641,5483"/>
+<area shape="rect" id="node97" href="$de/d33/classFossology_1_1Lib_1_1View_1_1PagedResultTest.html" title=" " alt="" coords="488,5507,635,5549"/>
+<area shape="rect" id="node98" href="$d1/d7e/classFossology_1_1Lib_1_1View_1_1PagedTextResultTest.html" title=" " alt="" coords="482,5573,641,5614"/>
+<area shape="rect" id="node99" href="$da/dd1/classFossology_1_1Lib_1_1View_1_1TextRendererTest.html" title=" " alt="" coords="488,5638,635,5679"/>
+<area shape="rect" id="node100" href="$de/d80/classFossology_1_1Lib_1_1View_1_1UrlBuilderTest.html" title=" " alt="" coords="488,5703,635,5745"/>
+<area shape="rect" id="node101" href="$dc/d43/classFossology_1_1MarkdownReport_1_1Test_1_1MarkdownReportWriterTest.html" title="Tests for MarkdownReportWriter." alt="" coords="445,5769,678,5810"/>
+<area shape="rect" id="node102" href="$d0/d03/classFossology_1_1MarkdownReport_1_1Test_1_1ReportWorkflowTest.html" title=" " alt="" coords="460,5834,663,5875"/>
+<area shape="rect" id="node103" href="$d3/dba/classFossology_1_1Report_1_1Test_1_1SchedulerTest.html" title="Test for unified report." alt="" coords="479,5899,643,5941"/>
+<area shape="rect" id="node104" href="$d8/d6c/classFossology_1_1ReportImport_1_1Test_1_1CycloneDxImportSourceTest.html" title=" " alt="" coords="442,5965,681,6006"/>
+<area shape="rect" id="node105" href="$db/ddb/classFossology_1_1Reuser_1_1ReuseAutoDetectTest.html" title=" " alt="" coords="456,6030,667,6071"/>
+<area shape="rect" id="node106" href="$df/db5/classFossology_1_1Reuser_1_1Test_1_1SchedulerTest.html" title="Tests for Reuser agent and scheduler interaction." alt="" coords="478,6095,645,6137"/>
+<area shape="rect" id="node107" href="$d1/d20/classFossology_1_1Spdx_1_1Test_1_1SchedulerTest.html" title="Tests for Spdx agent and scheduler interaction." alt="" coords="485,6161,638,6202"/>
+<area shape="rect" id="node108" href="$d9/df6/classFossology_1_1Spdx_1_1spdxutilTest.html" title=" " alt="" coords="459,6227,664,6253"/>
+<area shape="rect" id="node109" href="$d2/dc2/classFossology_1_1UI_1_1Api_1_1Helper_1_1RestHelperTest.html" title="Test cases for RestHelper." alt="" coords="473,6278,650,6319"/>
+<area shape="rect" id="node110" href="$d3/dfc/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1AuthControllerTest.html" title="Test for AuthController." alt="" coords="451,6343,672,6385"/>
+<area shape="rect" id="node111" href="$d4/d73/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1CopyrightControllerTest.html" title=" " alt="" coords="434,6409,689,6450"/>
+<area shape="rect" id="node112" href="$d7/d4f/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1FolderControllerTest.html" title="Test for FolderController." alt="" coords="446,6474,677,6515"/>
+<area shape="rect" id="node113" href="$d4/d95/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1GroupControllerTest.html" title="Tests for GroupController." alt="" coords="446,6539,677,6581"/>
+<area shape="rect" id="node114" href="$d5/df0/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1InfoControllerTest.html" title="Test cases for InfoController." alt="" coords="453,6605,669,6646"/>
+<area shape="rect" id="node115" href="$dc/d61/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1JobControllerTest.html" title="Tests for JobController." alt="" coords="456,6670,667,6711"/>
+<area shape="rect" id="node116" href="$de/da9/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1LicenseCompatibilityRuleControllerTest.html" title="Unit tests for LicenseCompatibilityRuleController." alt="" coords="442,6736,681,6792"/>
+<area shape="rect" id="node117" href="$d1/dc2/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1LicenseControllerTest.html" title="Unit tests for LicenseController." alt="" coords="441,6817,681,6858"/>
+<area shape="rect" id="node118" href="$d3/df1/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1MaintenanceControllerTest.html" title="Tests for MaintenanceController." alt="" coords="424,6882,699,6923"/>
+<area shape="rect" id="node119" href="$df/d69/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1OsselotControllerTest.html" title="Test cases for OsselotController." alt="" coords="441,6947,681,6989"/>
+<area shape="rect" id="node120" href="$d2/dda/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1ReportControllerTest.html" title="Tests for ReportController." alt="" coords="444,7013,679,7054"/>
+<area shape="rect" id="node121" href="$dc/d78/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1UploadControllerTest.html" title="Unit tests for UploadController." alt="" coords="443,7078,680,7119"/>
+<area shape="rect" id="node122" href="$d1/d44/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1UploadTreeControllerTest.html" title=" " alt="" coords="429,7143,693,7185"/>
+<area shape="rect" id="node123" href="$dd/da8/classFossology_1_1UI_1_1Api_1_1Test_1_1Controllers_1_1UserControllerTest.html" title="Test cases for UserController." alt="" coords="451,7209,672,7250"/>
+<area shape="rect" id="node124" href="$df/dc8/classFossology_1_1UI_1_1Api_1_1Test_1_1Helper_1_1AuthHelperTest.html" title="Test cases for AuthHelper." alt="" coords="475,7274,647,7315"/>
+<area shape="rect" id="node125" href="$d9/d60/classFossology_1_1UI_1_1Api_1_1Test_1_1Helper_1_1DbHelperTest.html" title="Tests for DbHelper." alt="" coords="481,7339,641,7381"/>
+<area shape="rect" id="node126" href="$dc/d81/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1AnalysisTest.html" title="Tests for Analysis model." alt="" coords="481,7405,641,7446"/>
+<area shape="rect" id="node127" href="$de/d53/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1DeciderTest.html" title="Tests for Decider model." alt="" coords="481,7470,641,7511"/>
+<area shape="rect" id="node128" href="$dd/da8/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1FileTest.html" title="Tests for File model." alt="" coords="481,7535,641,7577"/>
+<area shape="rect" id="node129" href="$d8/d70/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1FolderTest.html" title="Tests for Folder model." alt="" coords="481,7601,641,7642"/>
+<area shape="rect" id="node130" href="$dd/de9/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1InfoTest.html" title="Tests for Info model." alt="" coords="481,7666,641,7707"/>
+<area shape="rect" id="node131" href="$d4/ddf/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1LicenseTest.html" title="Test for License model." alt="" coords="481,7731,641,7773"/>
+<area shape="rect" id="node132" href="$d3/d56/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1ReuserTest.html" title="Tests for Reuser model." alt="" coords="481,7797,641,7838"/>
+<area shape="rect" id="node133" href="$df/dcc/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1ScanOptionsTest.html" title="Tests for ScanOption model." alt="" coords="469,7862,653,7903"/>
+<area shape="rect" id="node134" href="$d3/d76/classKotobaAgentPluginTest.html" title="Test for class KotobaAgentPlugin::isAgentScheduledForUpload()" alt="" coords="476,7928,647,7955"/>
+<area shape="rect" id="node135" href="$d4/dbd/classMonkSchedulerTest.html" title=" " alt="" coords="487,7979,635,8005"/>
+<area shape="rect" id="node136" href="$d6/dc3/classNinkaScheduledTest.html" title=" " alt="" coords="485,8029,637,8056"/>
+<area shape="rect" id="node137" href="$da/df5/classOjoSchedulerTest.html" title="Functional test cases for ojo agent using scheduler." alt="" coords="494,8080,629,8107"/>
+<area shape="rect" id="node138" href="$dd/d10/classStartUpTest.html" title=" " alt="" coords="513,8131,610,8157"/>
+<area shape="rect" id="node139" href="$d7/d7a/classTestCLib.html" title=" " alt="" coords="523,8181,599,8208"/>
+<area shape="rect" id="node140" href="$d2/d81/classUIExportListTest.html" title=" " alt="" coords="498,8232,625,8259"/>
+<area shape="rect" id="node141" href="$d3/db6/classUploadPermissionPageTest.html" title="Test for UploadPermissionPage::insertPermission(), covering the broken upload membership check fix @r..." alt="" coords="463,8283,660,8309"/>
+<area shape="rect" id="node142" href="$d1/d91/classUploadSrvPageTest.html" title="Test for UploadSrvPage::check_by_whitelist() @runTestsInSeparateProcesses @preserveGlobalState disabl..." alt="" coords="488,8333,635,8360"/>
+<area shape="rect" id="node143" href="$d3/d04/classbulkTest.html" title=" " alt="" coords="523,8384,599,8411"/>
+<area shape="rect" id="node144" href="$de/df5/classcli1Test.html" title=" " alt="" coords="526,8435,597,8461"/>
+<area shape="rect" id="node145" href="$d0/d42/classcliParamsTest4Mimetype.html" title="Test mimetype agent from cli." alt="" coords="469,8485,654,8512"/>
+<area shape="rect" id="node146" href="$d1/db6/classcliParamsTest4Ununpack.html" title="Test the ununpack agent cli parameters. (Normal)" alt="" coords="469,8536,653,8563"/>
+<area shape="rect" id="node147" href="$d9/d2e/classcliParamsTest4UnunpackExcption.html" title="Test the ununpack agent cli parameters. (Exceptions)" alt="" coords="441,8587,681,8613"/>
+<area shape="rect" id="node148" href="$d1/d7a/classcliParamsTest4WgetAgent.html" title=" " alt="" coords="466,8637,657,8664"/>
+<area shape="rect" id="node149" href="$da/d75/classcliTest.html" title=" " alt="" coords="530,8688,593,8715"/>
+<area shape="rect" id="node150" href="$d6/d5a/classft__DelagentTest.html" title="test delagent cli" alt="" coords="500,8739,623,8765"/>
+<area shape="rect" id="node151" href="$d7/d64/classft__cliDelagentTest.html" title="test the delagent agent thru command line." alt="" coords="492,8789,631,8816"/>
+<area shape="rect" id="node152" href="$d3/dbd/classft__cliPkgagentTest.html" title="Test cli parameter i and v and rpm file and no parameters." alt="" coords="491,8840,631,8867"/>
+<area shape="rect" id="node153" href="$de/d3c/classschedulerTest.html" title=" " alt="" coords="506,8891,617,8917"/>
+<area shape="rect" id="node154" href="$d4/d53/classtest__common__active.html" title=" " alt="" coords="482,8941,641,8968"/>
+<area shape="rect" id="node155" href="$d5/d5d/classtest__common__auth.html" title=" " alt="" coords="488,8992,635,9019"/>
+<area shape="rect" id="node156" href="$dc/d63/classtest__common__cache.html" title=" " alt="" coords="483,9043,639,9069"/>
+<area shape="rect" id="node157" href="$d9/dd8/classtest__common__cli.html" title=" " alt="" coords="495,9093,628,9120"/>
+<area shape="rect" id="node158" href="$db/d08/classtest__common__dir.html" title=" " alt="" coords="494,9144,629,9171"/>
+<area shape="rect" id="node159" href="$db/dec/classtest__common__license__file.html" title=" " alt="" coords="466,9195,657,9221"/>
+<area shape="rect" id="node160" href="$d2/dd2/classtest__common__multicompare.html" title=" " alt="" coords="457,9245,666,9272"/>
+<area shape="rect" id="node161" href="$de/d56/classtest__common__parm.html" title=" " alt="" coords="485,9296,637,9323"/>
+<area shape="rect" id="node162" href="$d2/d68/classtest__common__pkg.html" title=" " alt="" coords="490,9347,633,9373"/>
+<area shape="rect" id="node163" href="$d5/d76/classtest__common__sysconfig.html" title=" " alt="" coords="472,9397,651,9424"/>
+<area shape="rect" id="node164" href="$db/df0/classtest__common__ui.html" title=" " alt="" coords="496,5,627,32"/>
+<area shape="rect" id="node165" href="$d2/d31/classtest__cp2foss.html" title="test cli cp2foss" alt="" coords="509,56,613,83"/>
+<area shape="rect" id="node166" href="$d0/d0a/classtest__fo__copyright__list.html" title=" " alt="" coords="480,107,643,133"/>
+<area shape="rect" id="node167" href="$d4/d55/classtest__fo__nomos__license__list.html" title="test cli fo_nomos_license_list" alt="" coords="462,157,661,184"/>
+<area shape="rect" id="node168" href="$d8/d52/classtest__fossdash__config.html" title=" " alt="" coords="482,208,641,235"/>
+<area shape="rect" id="node169" href="$d1/dda/classtest__fossjobs.html" title="test cli fossjobs" alt="" coords="507,259,615,285"/>
+<area shape="rect" id="node170" href="$d1/d21/classtest__oneshot.html" title="test for one&#45;shot nomos/copyright" alt="" coords="508,309,615,336"/>
+<area shape="rect" id="node171" href="$df/d92/classtest__showjobs.html" title=" " alt="" coords="504,360,619,387"/>
+<area shape="rect" id="node172" href="$d0/da2/classui__picker__Test.html" title=" " alt="" coords="505,411,618,437"/>
+<area shape="rect" id="node7" href="$d7/d4c/classNomosFunTest.html" title="Runs regression test on NOMOS." alt="" coords="815,461,932,488"/>
+<area shape="rect" id="node8" href="$dd/d21/classOneShotJSON.html" title="Run one&#45;shot license analysis on JSON license." alt="" coords="819,512,928,539"/>
+<area shape="rect" id="node9" href="$d0/dca/classOneShotMultiFileTest.html" title="Perform a one&#45;shot license analysis on multiple files." alt="" coords="794,563,953,589"/>
+<area shape="rect" id="node10" href="$da/da4/classOneShotOracleBerkeleyDB.html" title="Perform a one&#45;shot license analysis on Oracle&#45;Berkeley&#45;DB and sleepycat license." alt="" coords="776,613,971,640"/>
+<area shape="rect" id="node11" href="$db/dd5/classOneShotafferoTest.html" title="Perform a one&#45;shot license analysis on a affero 2 and 3 licenses." alt="" coords="803,664,944,691"/>
+<area shape="rect" id="node12" href="$d2/dc6/classOneShotbsdTest.html" title="Perform a one&#45;shot license analysis on a file (include bsd license)" alt="" coords="810,715,937,741"/>
+<area shape="rect" id="node13" href="$d0/d1c/classOneShotemptyTest.html" title="Run a one&#45;shot license test on an empty file." alt="" coords="801,765,946,792"/>
+<area shape="rect" id="node14" href="$d0/dd9/classOneShotgpl3Test.html" title="Perform a one&#45;shot analysis on GPL_v3 license." alt="" coords="808,816,939,843"/>
+<area shape="rect" id="node15" href="$d8/d6f/classOneShotgplv21Test.html" title="Run one&#45;shot license analysis on LGPL_v2.1 license." alt="" coords="800,3844,947,3871"/>
+<area shape="rect" id="node16" href="$db/d00/classOneShotnoneTest.html" title="Perform a one&#45;shot license analysis on a file with no license." alt="" coords="806,867,941,893"/>
+<area shape="rect" id="node67" href="$d8/dfd/classFossology_1_1Lib_1_1Db_1_1ModernDbManagerTest.html" title=" " alt="" coords="772,3895,975,3937"/>
+<area shape="rect" id="node68" href="$df/dad/classFossology_1_1Lib_1_1Db_1_1SolidDbManagerTest.html" title=" " alt="" coords="780,3778,967,3819"/>
+<area shape="rect" id="node81" href="$df/d4d/classFossology_1_1Lib_1_1Data_1_1Clearing_1_1ClearingEventTypesTest.html" title=" " alt="" coords="754,4555,993,4597"/>
+<area shape="rect" id="node82" href="$d6/da3/classFossology_1_1Lib_1_1Data_1_1DecisionScopesTest.html" title=" " alt="" coords="796,4621,951,4662"/>
+<area shape="rect" id="node83" href="$d6/d34/classFossology_1_1Lib_1_1Data_1_1DecisionTypesTest.html" title=" " alt="" coords="801,4686,946,4727"/>
+<area shape="rect" id="node173" title=" " alt="" coords="5,9575,113,9601"/>
+<area shape="rect" id="node174" href="$df/ded/classTestAboutMenu.html" title=" " alt="" coords="812,10867,935,10893"/>
+<area shape="rect" id="node175" href="$da/d0f/classTestCreateFolder.html" title=" " alt="" coords="203,9651,334,9677"/>
+<area shape="rect" id="node176" href="$d1/dcd/classTestOrganizeFolders.html" title=" " alt="" coords="192,9701,345,9728"/>
+<area shape="rect" id="node177" href="$df/d23/classTestRepoLogin.html" title=" " alt="" coords="815,8181,931,8208"/>
+<area shape="rect" id="node178" href="$d9/d04/classTestToolsMenu.html" title=" " alt="" coords="210,9499,327,9525"/>
+<area shape="rect" id="node179" href="$d5/dcd/classfossologyTest.html" title=" " alt="" coords="213,9549,324,9576"/>
+<area shape="rect" id="node180" href="$d5/d51/classfossologyTestCase.html" title=" " alt="" coords="490,9524,633,9551"/>
+<area shape="rect" id="node181" href="$de/d5c/classAddUserTest.html" title=" " alt="" coords="822,10765,925,10792"/>
+<area shape="rect" id="node182" href="$da/dff/classAdminCustomTextManagementTest.html" title=" " alt="" coords="747,10816,1000,10843"/>
+<area shape="rect" id="node183" href="$d0/df5/classBasicFolderTest.html" title=" " alt="" coords="812,8232,935,8259"/>
+<area shape="rect" id="node184" href="$d0/dac/classCreateDeleteFldrTest.html" title=" " alt="" coords="794,8283,953,8309"/>
+<area shape="rect" id="node185" href="$df/d73/classCreateFolderTest.html" title=" " alt="" coords="808,8333,939,8360"/>
+<area shape="rect" id="node186" href="$db/d62/classDeleteFolderTest.html" title=" " alt="" coords="808,8384,939,8411"/>
+<area shape="rect" id="node187" href="$df/d0d/classDupFolderTest.html" title=" " alt="" coords="816,8435,931,8461"/>
+<area shape="rect" id="node188" href="$da/d6c/classDupUploadTest.html" title=" " alt="" coords="813,8485,933,8512"/>
+<area shape="rect" id="node189" href="$d9/d9e/classDupUserTest.html" title=" " alt="" coords="821,8536,925,8563"/>
+<area shape="rect" id="node190" href="$d0/d4a/classEditFolderDescriptionOnlyTest.html" title=" " alt="" coords="765,8587,982,8613"/>
+<area shape="rect" id="node191" href="$db/d8b/classEditFolderNameOnlyTest.html" title=" " alt="" coords="782,8637,965,8664"/>
+<area shape="rect" id="node192" href="$db/d5a/classEditFolderTest.html" title=" " alt="" coords="817,8688,930,8715"/>
+<area shape="rect" id="node193" href="$d5/d03/classEmailUserTest.html" title=" " alt="" coords="816,8739,931,8765"/>
+<area shape="rect" id="node194" href="$d1/dfc/classFoldersCreateMenuTest.html" title=" " alt="" coords="786,8789,961,8816"/>
+<area shape="rect" id="node195" href="$d4/dcd/classFoldersDeleteMenuTest.html" title=" " alt="" coords="786,8840,961,8867"/>
+<area shape="rect" id="node196" href="$d0/dc8/classFoldersEditMenuTest.html" title=" " alt="" coords="795,8891,951,8917"/>
+<area shape="rect" id="node197" href="$d0/def/classFoldersMoveMenuTest.html" title=" " alt="" coords="790,8941,957,8968"/>
+<area shape="rect" id="node198" href="$da/dd5/classMoveFolderTest.html" title=" " alt="" coords="811,8992,935,9019"/>
+<area shape="rect" id="node199" href="$d9/d33/classOneShotTablegplv21Test.html" title=" " alt="" coords="783,9043,964,9069"/>
+<area shape="rect" id="node200" href="$d1/d12/classSearchMenuTest.html" title=" " alt="" coords="809,9093,937,9120"/>
+<area shape="rect" id="node201" href="$d9/d2f/classUploadFileMenuTest.html" title=" " alt="" coords="797,9144,950,9171"/>
+<area shape="rect" id="node202" href="$d7/dcb/classUploadFileTest.html" title=" " alt="" coords="815,9195,932,9221"/>
+<area shape="rect" id="node203" href="$d7/d2d/classUploadInstructMenuTest.html" title=" " alt="" coords="784,9245,963,9272"/>
+<area shape="rect" id="node204" href="$df/d66/classUploadOneShotMenuTest.html" title=" " alt="" coords="781,9296,966,9323"/>
+<area shape="rect" id="node205" href="$d4/dfd/classUploadServerMenuTest.html" title=" " alt="" coords="787,9347,959,9373"/>
+<area shape="rect" id="node206" href="$d8/d6d/classUploadSrvTest.html" title=" " alt="" coords="816,9397,931,9424"/>
+<area shape="rect" id="node207" href="$db/d0b/classUploadUrlMenuTest.html" title=" " alt="" coords="799,9448,948,9475"/>
+<area shape="rect" id="node208" href="$d2/d85/classUploadUrlTest.html" title=" " alt="" coords="817,9499,930,9525"/>
+<area shape="rect" id="node209" href="$d9/d26/classUploadsDeleteMenuTest.html" title=" " alt="" coords="783,9549,963,9576"/>
+<area shape="rect" id="node210" href="$d2/d04/classUploadsMoveMenuTest.html" title=" " alt="" coords="787,9600,960,9627"/>
+<area shape="rect" id="node211" href="$dd/d8f/classbrowseUPloadedTest.html" title=" " alt="" coords="795,9651,952,9677"/>
+<area shape="rect" id="node212" href="$d0/d7c/classcleanupRF.html" title=" " alt="" coords="828,9701,919,9728"/>
+<area shape="rect" id="node213" href="$dd/dc2/classcleanupTestData.html" title=" " alt="" coords="808,9752,939,9779"/>
+<area shape="rect" id="node214" href="$d0/da2/classcreateSuiUsers.html" title=" " alt="" coords="813,9803,933,9829"/>
+<area shape="rect" id="node215" href="$db/dbe/classcreateUIUsers.html" title=" " alt="" coords="816,9853,931,9880"/>
+<area shape="rect" id="node216" href="$da/d92/classmyFirstTest.html" title=" " alt="" coords="825,9904,922,9931"/>
+<area shape="rect" id="node217" href="$d8/dbe/classnoEmailUserTest.html" title=" " alt="" coords="808,9955,939,9981"/>
+<area shape="rect" id="node218" href="$df/d44/classrhelTest.html" title=" " alt="" coords="837,10005,910,10032"/>
+<area shape="rect" id="node219" href="$d8/dff/classrunMyTest.html" title=" " alt="" coords="829,10056,918,10083"/>
+<area shape="rect" id="node220" href="$d5/d20/classsomeTest.html" title=" " alt="" coords="831,10107,915,10133"/>
+<area shape="rect" id="node221" href="$d7/d44/classuploadSrvDirTest.html" title=" " alt="" coords="807,10157,939,10184"/>
+<area shape="rect" id="node222" href="$d1/d90/classuploadSrvFileTest.html" title=" " alt="" coords="805,10208,941,10235"/>
+<area shape="rect" id="node223" href="$d2/dab/classuploadTestDataTest.html" title=" " alt="" coords="799,10259,948,10285"/>
+<area shape="rect" id="node224" href="$db/de2/classuploadUnpack.html" title=" " alt="" coords="816,10309,931,10336"/>
+<area shape="rect" id="node225" href="$db/d49/classuploadWEMailTest.html" title=" " alt="" coords="803,10360,944,10387"/>
+<area shape="rect" id="node226" href="$dc/dca/classuploadWoutEMailTest.html" title=" " alt="" coords="793,10411,954,10437"/>
+<area shape="rect" id="node227" href="$d9/d10/classuserEditAnyTest.html" title=" " alt="" coords="810,10461,937,10488"/>
+<area shape="rect" id="node228" href="$d2/dc1/classverify23D1F1L.html" title=" " alt="" coords="815,10512,931,10539"/>
+<area shape="rect" id="node229" href="$da/dc1/classverifyDirsOnly.html" title=" " alt="" coords="816,10563,931,10589"/>
+<area shape="rect" id="node230" href="$d6/ddc/classverifyFossolyTest.html" title=" " alt="" coords="806,10613,941,10640"/>
+<area shape="rect" id="node231" href="$d5/d2b/classverifySimpletest.html" title=" " alt="" coords="809,10664,938,10691"/>
+<area shape="rect" id="node232" href="$d2/d4e/classzendTest.html" title=" " alt="" coords="834,10715,913,10741"/>
+</map>
