@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['badrequestcontroller_7193',['BadRequestController',['../d0/d1d/classFossology_1_1UI_1_1Api_1_1Controllers_1_1BadRequestController.html',1,'Fossology::UI::Api::Controllers']]],
+  ['basicfoldertest_7194',['BasicFolderTest',['../d0/df5/classBasicFolderTest.html',1,'']]],
+  ['bomreportgenerator_7195',['BomReportGenerator',['../db/d1b/classFossology_1_1CycloneDX_1_1BomReportGenerator.html',1,'Fossology::CycloneDX']]],
+  ['browselicense_7196',['BrowseLicense',['../d2/de4/classFossology_1_1UI_1_1Page_1_1BrowseLicense.html',1,'Fossology::UI::Page']]],
+  ['browseuploaddelete_7197',['BrowseUploadDelete',['../dd/dd3/classFossology_1_1DelAgent_1_1UI_1_1Page_1_1BrowseUploadDelete.html',1,'Fossology::DelAgent::UI::Page']]],
+  ['browseuploadedtest_7198',['browseUPloadedTest',['../dd/d8f/classbrowseUPloadedTest.html',1,'']]],
+  ['bucketagentplugin_7199',['BucketAgentPlugin',['../d1/df3/classBucketAgentPlugin.html',1,'']]],
+  ['bucketdef_5fstruct_7200',['bucketdef_struct',['../d7/dde/structbucketdef__struct.html',1,'']]],
+  ['bucketpool_5fstruct_7201',['bucketpool_struct',['../d1/d4c/structbucketpool__struct.html',1,'']]],
+  ['build_7202',['Build',['../d2/de0/classBuild.html',1,'']]],
+  ['bulkaction_7203',['BulkAction',['../d8/d79/structBulkAction.html',1,'']]],
+  ['bulkarguments_7204',['BulkArguments',['../d7/d39/structBulkArguments.html',1,'']]],
+  ['bulkhistory_7205',['BulkHistory',['../d8/d81/classFossology_1_1UI_1_1Api_1_1Models_1_1BulkHistory.html',1,'Fossology::UI::Api::Models']]],
+  ['bulkhistorytest_7206',['BulkHistoryTest',['../d8/d35/classFossology_1_1UI_1_1Api_1_1Test_1_1Models_1_1BulkHistoryTest.html',1,'Fossology::UI::Api::Test::Models']]],
+  ['bulkmatchesgetter_7207',['BulkMatchesGetter',['../d3/d64/classFossology_1_1Lib_1_1Report_1_1BulkMatchesGetter.html',1,'Fossology::Lib::Report']]],
+  ['bulkmatchesgettertest_7208',['BulkMatchesGetterTest',['../de/d33/classFossology_1_1Lib_1_1Report_1_1BulkMatchesGetterTest.html',1,'Fossology::Lib::Report']]],
+  ['bulktest_7209',['bulkTest',['../d3/d04/classbulkTest.html',1,'']]],
+  ['bulktextexport_7210',['BulkTextExport',['../d9/d95/classFossology_1_1Lib_1_1Application_1_1BulkTextExport.html',1,'Fossology::Lib::Application']]],
+  ['bulktextexporttest_7211',['BulkTextExportTest',['../d3/d8d/classFossology_1_1Lib_1_1Application_1_1BulkTextExportTest.html',1,'Fossology::Lib::Application']]]
+];
