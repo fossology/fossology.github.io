@@ -1,0 +1,6 @@
+<map id="ScanDeps.Parsers.PurlParser" name="ScanDeps.Parsers.PurlParser">
+<area shape="rect" id="node1" title=" " alt="" coords="253,5,459,97"/>
+<area shape="rect" id="node2" href="$da/d06/classScanDeps_1_1Parsers_1_1GitHubParser.html" title=" " alt="" coords="5,160,232,237"/>
+<area shape="rect" id="node3" href="$d9/d78/classScanDeps_1_1Parsers_1_1GoParser.html" title=" " alt="" coords="257,145,455,252"/>
+<area shape="rect" id="node4" href="$d4/d80/classScanDeps_1_1Parsers_1_1MavenParser.html" title=" " alt="" coords="479,160,705,237"/>
+</map>

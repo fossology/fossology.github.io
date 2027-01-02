@@ -1,0 +1,25 @@
+var classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest =
+[
+    [ "buildClearingDecision", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#af1116ae5672e53cf8f97f9ae5a45d8e8", null ],
+    [ "mockEmptyLicenseMap", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a5e75f86127ba3f0ba250312adb3954c9", null ],
+    [ "setUp", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#ab74f8e881e7cec50290e5afa8bf8cfb9", null ],
+    [ "tearDown", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a30db0491748ec96e23550fb1f9643e14", null ],
+    [ "testAddCopyrightResultsAttachesScannerAndEditedEntries", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#abcdd96bfb0536da86c26660183b066d3", null ],
+    [ "testAddCopyrightResultsReturnsEarlyWithoutCopyrightAgent", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#af7fffd3bf163b3f7477095b7866ce554", null ],
+    [ "testAddScannerResultsPopulatesFilesAndLicensesAndSkipsVoid", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a7132019fb2ead1ef36f4a09ea3ca6096", null ],
+    [ "testAddScannerResultsReturnsEmptyWhenNoSuccessfulScanners", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a65dbb71387c952b4b767d1610a9bb030", null ],
+    [ "testGetFilesWithLicensesFromClearingsHandlesStandardCustomRemovedAndMissing", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#acd0742f917dbba3f746ba50baa386fd8", null ],
+    [ "testUpdateOrInsertReportgenEntryInsertsWhenMissing", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a378ce386be062bd71370ad34a29cc494", null ],
+    [ "testUpdateOrInsertReportgenEntryUpdatesExistingRow", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#af3a5efa78f692abf412dd0c73b8419d1", null ],
+    [ "$agentDao", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a7e0014f45c2566b9c6cf912a6401cb04", null ],
+    [ "$assertCountBefore", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#abaa7b0a71736f98aa8235cc628ef2fd7", null ],
+    [ "$clearingDao", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a9236802a5b520d3adfa4cb654164a8cd", null ],
+    [ "$copyrightDao", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a90276f72940d5a640d9c999ab6cd478b", null ],
+    [ "$dbManager", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a21451630f6f1c0875d4ce2beb040af29", null ],
+    [ "$hadContainer", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a875bc3fec5adb88305eeb707c17674bc", null ],
+    [ "$licenseDao", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#aaa4f1cd3efc7c63baf9631bd9fa72b88", null ],
+    [ "$prevErrorLog", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#ab6167e97e7c2d291c96322e3db794eb6", null ],
+    [ "$previousContainer", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#ae5041eb45e88bd0a84e6e9a3196d69e0", null ],
+    [ "$tmpErrorLog", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#a74467482a3ac507fead80a2190e41f39", null ],
+    [ "$uploadDao", "d2/dd6/classFossology_1_1Lib_1_1Report_1_1ReportUtilsTest.html#af4b2db345b56b60dd5fdcda66c454a50", null ]
+];
